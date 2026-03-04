@@ -80,4 +80,6 @@ for i, value in enumerate(country_sales):
   plotting.text(i, value , f"{value:.0f}", ha='center', va = 'bottom')
 plt.show()
 
+df["Category"] = df["Category"].str.title()
+print(df["Category"].unique())
 df.to_csv("cleaned_amazon.csv", index=False)
