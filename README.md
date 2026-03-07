@@ -6,7 +6,7 @@ An end-to-end data analysis project on **100,000 Amazon orders** across 5 countr
 
 ## 📊 Dashboard Preview
 
-![Dashboard](screenshots/Amazon%20data%20analysis%20dashboard.pdf)
+![Dashboard](screenshots/Dashboard.png)
 
 ---
 
